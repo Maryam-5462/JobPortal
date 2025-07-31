@@ -1,0 +1,51 @@
+﻿@model JobAppPortalApp.Models.JobPosition
+
+@{
+    ViewData["Title"] = "Delete Job";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="glass-card text-light p-5 rounded-4 shadow-lg border border-danger border-opacity-50">
+                <h2 class="text-danger fw-bold mb-4 text-center">⚠️ Confirm Job Deletion</h2>
+
+                <dl class="row mb-4">
+                    <dt class="col-sm-4 fw-semibold">Title:</dt>
+                    <dd class="col-sm-8">@Model.Title</dd>
+
+                    <dt class="col-sm-4 fw-semibold">Description:</dt>
+                    <dd class="col-sm-8">@Model.Description</dd>
+
+                    <dt class="col-sm-4 fw-semibold">Salary:</dt>
+                    <dd class="col-sm-8">@Model.Salary</dd>
+                </dl>
+
+                <form asp-action="Delete">
+                    <input type="hidden" asp-for="Id" />
+                    <div class="d-flex justify-content-between">
+                        <button type="submit" class="btn btn-danger px-4 fw-semibold">🗑️ Delete</button>
+                        <a asp-action="Index" class="btn btn-outline-light px-4">⬅️ Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .glass-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(8px);
+    }
+
+    .btn-outline-light:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        border-color: #fff;
+    }
+
+    .btn-danger:hover {
+        background-color: #dc3545 !important;
+        box-shadow: 0 0 10px #dc3545;
+    }
+</style>

@@ -1,0 +1,44 @@
+﻿@model IEnumerable<JobAppPortalApp.Models.Applicant>
+@{
+    ViewData["Title"] = "Applicants List";
+}
+
+<h2 class="text-white mb-4 text-center fw-bold display-6">Applicants</h2>
+
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    @foreach (var item in Model)
+    {
+        <div class="col">
+            <div class="card h-100 shadow glass-card text-light border-light bg-dark bg-opacity-50">
+                <div class="card-body">
+                    <h5 class="card-title">@item.FullName</h5>
+                    <p class="card-text"><strong>Email:</strong> @item.Email</p>
+                    <p class="card-text"><strong>Job Position:</strong> @item.JobPosition?.Title</p>
+                    <a href="@item.ResumeUrl" target="_blank" class="btn btn-outline-info btn-sm mb-2">📄 View Resume</a>
+                    <div class="d-flex justify-content-between mt-3">
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">✏️ Edit</a>
+                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-primary">🔍 Details</a>
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">🗑️ Delete</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<div class="text-center mt-4">
+    <a asp-action="Create" class="btn btn-success btn-lg shadow">➕ Apply for Job</a>
+</div>
+
+<style>
+    .glass-card {
+        border-radius: 15px;
+        background-color: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(5px);
+        transition: transform 0.2s ease;
+    }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+        }
+</style>

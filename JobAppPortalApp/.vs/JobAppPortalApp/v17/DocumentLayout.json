@@ -1,0 +1,561 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\controllers\\jobpositionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\controllers\\jobpositionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\controllers\\applicantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\controllers\\applicantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\models\\myappuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\models\\myappuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\jobappportalapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\jobappportalapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\jobpositions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\jobpositions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\jobpositions\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\jobpositions\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\jobpositions\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\jobpositions\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\jobpositions\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\jobpositions\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\jobpositions\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\jobpositions\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\applicants\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\applicants\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\applicants\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\applicants\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\applicants\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\applicants\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\applicants\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\applicants\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\applicants\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\applicants\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\models\\jobposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\models\\jobposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/JobPortalDB/True/SqlTable/dbo.JobPositions.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/JobPortalDB/True/SqlTable/dbo.Applicants.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\models\\applicant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\models\\applicant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\migrations\\20250705142509_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\migrations\\20250705142509_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|c:\\users\\hp\\new folder\\jobappportalapp\\jobappportalapp\\migrations\\20250706143541_initialidentitymigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D044A449-A774-4AD4-9917-0C7B67C298C8}|JobAppPortalApp\\JobAppPortalApp.csproj|solutionrelative:jobappportalapp\\migrations\\20250706143541_initialidentitymigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAALUAAAAAMjMzMzMfwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T13:19:05.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JobPositionsController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Controllers\\JobPositionsController.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Controllers\\JobPositionsController.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Controllers\\JobPositionsController.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Controllers\\JobPositionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:26:39.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:47:07.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-06T13:24:08.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAIAAAACAZmZmZmYswIwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T13:24:02.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAACoAAAAAMzMzMzMbwCIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-06T13:19:01.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Program.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Program.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:14:55.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicantsController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Controllers\\ApplicantsController.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Controllers\\ApplicantsController.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Controllers\\ApplicantsController.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Controllers\\ApplicantsController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAABgPQsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:46:52.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20250706143541_InitialIdentityMigration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Migrations\\20250706143541_InitialIdentityMigration.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Migrations\\20250706143541_InitialIdentityMigration.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Migrations\\20250706143541_InitialIdentityMigration.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Migrations\\20250706143541_InitialIdentityMigration.cs",
+              "ViewState": "AgIAAKgAAAAAZGZmZmYSwAsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T14:35:41.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MyAppUser.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Models\\MyAppUser.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Models\\MyAppUser.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Models\\MyAppUser.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Models\\MyAppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T11:55:18.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\appsettings.json",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\appsettings.json",
+              "RelativeToolTip": "JobAppPortalApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-05T13:42:28.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAgwGsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-06T11:14:50.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-06T13:20:25.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "JobAppPortalApp\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-06T13:15:14.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JobAppPortalApp.csproj",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\JobAppPortalApp.csproj",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\JobAppPortalApp.csproj",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\JobAppPortalApp.csproj",
+              "RelativeToolTip": "JobAppPortalApp\\JobAppPortalApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-06T12:54:12.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\JobPositions\\Index.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\JobPositions\\Index.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\JobPositions\\Index.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\JobPositions\\Index.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:51:50.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\JobPositions\\Delete.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\JobPositions\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\JobPositions\\Delete.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\JobPositions\\Delete.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:51:29.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:41:47.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\JobPositions\\Details.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\JobPositions\\Details.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\JobPositions\\Details.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\JobPositions\\Details.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:51:35.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\JobPositions\\Edit.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\JobPositions\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\JobPositions\\Edit.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\JobPositions\\Edit.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAADwv1IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:51:41.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\JobPositions\\Create.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\JobPositions\\Create.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\JobPositions\\Create.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\JobPositions\\Create.cshtml",
+              "ViewState": "AgIAABcAAAAAMzMzMzMbwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:27:15.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:51:12.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Applicants\\Index.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\Applicants\\Index.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Applicants\\Index.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\Applicants\\Index.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwB0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:50:57.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Applicants\\Edit.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\Applicants\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Applicants\\Edit.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\Applicants\\Edit.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAwwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:50:50.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Applicants\\Details.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\Applicants\\Details.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Applicants\\Details.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\Applicants\\Details.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:50:44.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Applicants\\Delete.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\Applicants\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Applicants\\Delete.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\Applicants\\Delete.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:50:37.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Applicants\\Create.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\Applicants\\Create.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Applicants\\Create.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\Applicants\\Create.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:50:23.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "JobPosition.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Models\\JobPosition.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Models\\JobPosition.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Models\\JobPosition.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Models\\JobPosition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:44:32.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "dbo.JobPositions.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/JobPortalDB/True/SqlTable/dbo.JobPositions.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/JobPortalDB/True/SqlTable/dbo.JobPositions.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-05T14:53:54.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "dbo.Applicants.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/JobPortalDB/True/SqlTable/dbo.Applicants.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/JobPortalDB/True/SqlTable/dbo.Applicants.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-05T14:53:59.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Applicant.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Models\\Applicant.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Models\\Applicant.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Models\\Applicant.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Models\\Applicant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:44:03.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20250705142509_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Migrations\\20250705142509_Initial.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Migrations\\20250705142509_Initial.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Migrations\\20250705142509_Initial.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Migrations\\20250705142509_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T14:25:09.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "JobAppPortalApp\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:48:20.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "JobAppPortalApp\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\hp\\New folder\\JobAppPortalApp\\JobAppPortalApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "JobAppPortalApp\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T13:51:16.522Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

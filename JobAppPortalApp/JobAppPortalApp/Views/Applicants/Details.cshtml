@@ -1,0 +1,60 @@
+﻿@model JobAppPortalApp.Models.Applicant
+@{
+    ViewData["Title"] = "Applicant Details";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="glass-card text-light p-5 rounded-4 shadow-lg">
+                <h2 class="mb-4 text-center fw-bold">👤 Applicant Details</h2>
+
+                <div class="mb-3">
+                    <span class="fw-semibold">Full Name:</span>
+                    <span class="ms-2">@Model.FullName</span>
+                </div>
+
+                <div class="mb-3">
+                    <span class="fw-semibold">Email Address:</span>
+                    <span class="ms-2">@Model.Email</span>
+                </div>
+
+                <div class="mb-3">
+                    <span class="fw-semibold">Resume:</span>
+                    @if (!string.IsNullOrEmpty(Model.ResumeUrl))
+                    {
+                        <a href="@Model.ResumeUrl" target="_blank" class="btn btn-outline-info btn-sm ms-2">
+                            📄 View Resume
+                        </a>
+                    }
+                    else
+                    {
+                        <span class="text-muted ms-2">No resume uploaded</span>
+                    }
+                </div>
+
+                <div class="mb-4">
+                    <span class="fw-semibold">Job Applied:</span>
+                    <span class="ms-2">@Model.JobPosition?.Title</span>
+                </div>
+
+                <div class="d-flex justify-content-between">
+                    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning px-4">✏️ Edit</a>
+                    <a asp-action="Index" class="btn btn-outline-light px-4">⬅️ Back to List</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .glass-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(8px);
+    }
+
+    .btn-outline-light:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        border-color: #fff;
+    }
+</style>

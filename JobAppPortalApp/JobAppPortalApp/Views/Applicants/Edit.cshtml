@@ -1,0 +1,71 @@
+﻿@model JobAppPortalApp.Models.Applicant
+@{
+    ViewData["Title"] = "Edit Applicant";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="glass-form p-5 rounded-4 text-light shadow-lg">
+                <h2 class="text-center mb-4 fw-semibold">✏️ Edit Application</h2>
+
+                <form asp-action="Create">
+                    @* kept as you requested *@
+                    <input type="hidden" asp-for="Id" />
+
+                    <div asp-validation-summary="ModelOnly" class="text-danger small mb-3"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="FullName" class="form-label">Full Name</label>
+                        <input asp-for="FullName" class="form-control shadow-sm" />
+                        <span asp-validation-for="FullName" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Email" class="form-label">Email Address</label>
+                        <input asp-for="Email" class="form-control shadow-sm" type="email" />
+                        <span asp-validation-for="Email" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="ResumeUrl" class="form-label">Resume Link (URL)</label>
+                        <input asp-for="ResumeUrl" class="form-control shadow-sm" />
+                        <span asp-validation-for="ResumeUrl" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="JobPositionId" class="form-label">Select Job Position</label>
+                        <select asp-for="JobPositionId" asp-items="ViewBag.JobPositionId" class="form-select shadow-sm">
+                            <option value="">-- Choose --</option>
+                        </select>
+                        <span asp-validation-for="JobPositionId" class="text-danger small"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-success w-100 fw-semibold">💾 Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}
+
+<style>
+    .glass-form {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(6px);
+    }
+
+    .form-control, .form-select {
+        background-color: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+        .form-control:focus, .form-select:focus {
+            border-color: #198754;
+            box-shadow: 0 0 8px rgba(25, 135, 84, 0.8);
+        }
+</style>
